@@ -177,8 +177,8 @@ null
     heroku builds:cancel
     ```
     * Container manifest
-    * See [heroku.yml](heroku.yml)
-    * Creates a container from [Dockerfile.web](Dockerfile.web), attaches Redis and scheduler
+    * See `heroku.yml`
+      * Creates a container from `Dockerfile.web`, attaches postgres, logging (coralogix) and a scheduler
     * Container registry
     * Faster than CI builds triggered by GitHub commits
     ```bash
@@ -233,7 +233,7 @@ null
     # destroy app
     heroku apps:destroy -a meetup-bot-bot --confirm $HEROKU_APP
     ```
-    * TODO: document scheduler w/API commands
+    * TODO: document scheduler.sh w/API commands
 
 ## gitleaks
 * git pre-commit hook
