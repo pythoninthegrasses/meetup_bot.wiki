@@ -2,9 +2,41 @@
 
 **Table of Contents**
 * [Usage](#usage)
+  * [just](#just)
   * [Dev](#dev)
   * [Prod](#prod)
   * [gitleaks](#gitleaks)
+
+## just
+Build runner to abstract away most of the [Dev](Usage.md#dev) and [Prod](Usage.md#prod) commands.
+```bash
+just --list
+Available recipes:
+    build                # [docker]   build locally
+    build-clean          # [docker]   arm build w/docker-compose defaults (no push due to arm64)
+    buildx               # [docker]   arm build
+    checkbash            # [check]    lint sh script
+    default              # [halp]     list available commands
+    down                 # [docker]   remove docker-compose container(s) and networks
+    env                  # [heroku]   update env vars
+    exec                 # [docker]   ssh into container
+    export-reqs args=CWD # [deps]     export requirements.txt
+    install args=CWD     # [init]     install dependencies, tooling, and virtual environment
+    logs                 # [heroku]   get current heroku logs
+    open                 # [heroku]   open heroku url
+    pre-commit           # [git]      update pre-commit hooks
+    pull                 # [heroku]   pull latest image
+    push                 # [heroku]   push latest image / kick off a build on heroku from ci
+    release              # [docker]   release to heroku
+    run                  # [docker]   run container
+    run-heroku           # [heroku]   run container hosted on heroku
+    sh args=SCRIPT       # [scripts]  run script in working directory
+    stats                # [heroku]   get current heroku status
+    stop                 # [docker]   stop docker-compose container
+    sub                  # [git]      update git submodules
+    up                   # [docker]   start docker-compose container
+    update-deps args=CWD # [deps]     update dependencies
+```
 
 ## Dev
 ```bash
