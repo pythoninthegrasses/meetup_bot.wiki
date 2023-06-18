@@ -3,8 +3,9 @@
 **Table of Contents**
 * [Usage](#usage)
   * [just](#just)
-  * [Dev](#dev)
-  * [Prod](#prod)
+    * [examples](#examples)
+  * [dev](#dev)
+  * [prod](#prod)
   * [gitleaks](#gitleaks)
 
 ## just
@@ -37,8 +38,15 @@ Available recipes:
     up                   # [docker]   start docker-compose container
     update-deps args=CWD # [deps]     update dependencies
 ```
+### examples
+```bash
+just stats
+just release
+just open
+just logs
+```
 
-## Dev
+## dev
 ```bash
 # docker
 docker-compose build --pull --parallel --no-cache
@@ -107,7 +115,7 @@ HTTP/1.1 200 OK
 null
 ```
 
-## Prod
+## prod
 * Heroku
   * Setup
     ```bash
